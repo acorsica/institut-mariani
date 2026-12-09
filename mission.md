@@ -1,4 +1,6 @@
 ---
+title: "Mission de l’Institut Mariani"
+author: "unknown"
 document_role: source
 document_kind: institutional-document
 visibility: public
@@ -50,6 +52,12 @@ Cela implique notamment :
 - éviter la concentration opaque du pouvoir ;
 - soutenir les communs démocratiques ;
 - distinguer clairement les régimes institutionnels, politiques, patrimoniaux, techniques et entrepreneuriaux.
+
+### Coopération humaine et Livres Vivants
+
+Dans le périmètre fonctionnel décrit ici, l'Institut Mariani facilite la découverte mutuelle de personnes qui partagent des questions ou disposent de capacités complémentaires. Les Livres Vivants sont des lieux ouverts de connaissance, de contradiction, de contribution et de rencontre : nul n'a à adhérer aux convictions de leurs initiateurs pour y contribuer. L'Institut privilégie des moyens accessibles, même imparfaits, réutilisables et non captifs, pour permettre des coopérations librement consenties. Les résultats recherchés sont des contributions, rencontres, travaux communs et initiatives autonomes effectivement observés, et non la seule audience des publications.
+
+Voir la [doctrine des Livres Vivants](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/livre_vivant.md). Orientation approuvée par le Principal le 10 décembre 2026 ; elle ne modifie pas les statuts ni les autorités juridiques existantes.
 
 ## Axes de recherche et développement
 
