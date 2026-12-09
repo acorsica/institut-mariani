@@ -22,6 +22,10 @@ provenance:
   origin_ref: unknown
   origin_date: unknown
   derived_from: []
+last_modified_at: '2026-12-09'
+canonical_url: https://github.com/acorsica/institut-mariani/blob/main/initiatives.md
+title: Initiatives liées à l’Institut Mariani
+author: unknown
 ---
 
 
@@ -31,15 +35,11 @@ Ce document présente les principales initiatives liées à l’Institut Mariani
 
 ## PrivAI
 
-PrivAI est une initiative en développement au sein de l’Institut Mariani.
+PrivAI est une initiative de recherche en préfiguration fonctionnelle au sein de l’Institut Mariani. Elle vise une gouvernance fiduciaire, non extractive et démocratiquement contrôlable des traces personnelles et cognitives, des exports conversationnels, des Cogentigrams, des signatures structurelles, des représentations et des jumeaux numériques.
 
-Elle porte sur la gouvernance fiduciaire, non extractive et démocratiquement contrôlable :
+La **PrivAI Foundation** désigne le projet de future institution indépendante à vocation internationale, consacré aux libertés, aux droits et à la souveraineté cognitive. Les orientations de préfiguration couvrent sept missions : protection, liberté, souveraineté et équité cognitives, exil et asile cognitifs, sûreté démocratique et assurance indépendante. Elles comprennent l'évaluation des systèmes augmentant les pouvoirs des personnes morales, y compris les institutions et communs publics. Cogentia est une implémentation candidate, non la norme ni son propre certificateur.
 
-- des exports conversationnels ;
-- des jumeaux numériques ;
-- des Cogentigrams ;
-- des signatures structurelles ;
-- des traces personnelles et cognitives.
+Le [Livre Vivant PrivAI](https://privai.acorsica.org/) documente ces travaux. Il ne se confond ni avec l'initiative de recherche ni avec la future institution. Le [réalignement documentaire du 9 décembre 2026](https://github.com/acorsica/privai/issues/2) propage ces orientations, notamment celles du [Nouveau Contrat Social](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/nouveau-contrat-social.md), sans constituer une adoption de toutes les propositions normatives, une création de personne morale ou un portage juridique par C.O.R.S.I.C.A. Le [statut institutionnel](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/institutional-status.md) distingue ces états.
 
 Dépôt : [`acorsica/privai`](https://github.com/acorsica/privai)
 
